@@ -4,17 +4,7 @@
 
 ### Science Enthusiast • Karateka • Web Creator
 
-<p align="center">
-  <a href="https://github.com">
-    <img src="https://shields.io" />
-  </a>
-  <a href="https://instagram.com">
-    <img src="https://shields.io" />
-  </a>
-  <a href="mailto:vizaajay2@gmail.com">
-    <img src="https://shields.io" />
-  </a>
-</p>
+**[🔗 GitHub](https://github.com)** • **[📸 Instagram (@nviza_a02)](https://instagram.com)** • **[✉️ Gmail (vizaajay2@gmail.com)](mailto:vizaajay2@gmail.com)**
 
 </div>
 
@@ -56,14 +46,5 @@
 ### 🛠️ Teknologi & Alat
 
 <div align="center">
-  <img src="https://skillicons.dev" />
-</div>
-
----
-
-### 📊 Aktivitas GitHub
-
-<div align="center">
-  <img height="165em" src="https://vercel.app"/>
-  <img height="165em" src="https://vercel.app"/>
+  <code>HTML5</code> • <code>CSS3</code> • <code>JavaScript</code> • <code>Git</code> • <code>GitHub</code> • <code>VS Code</code>
 </div>
