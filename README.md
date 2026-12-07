@@ -1,9 +1,9 @@
 <div align="center">
 
-<!-- Header Animasi Mengetik -->
-<img src="https://demolab.com" alt="Typing SVG" />
+# 你好，我叫 Naviza Adiva R 👋
 
-<!-- Tombol Sosial Media / Kontak -->
+### Science Enthusiast • Karateka • Web Creator
+
 <p align="center">
   <a href="https://github.com">
     <img src="https://shields.io" />
@@ -67,8 +67,3 @@
   <img height="165em" src="https://vercel.app"/>
   <img height="165em" src="https://vercel.app"/>
 </div>
-
-
-
-
-
